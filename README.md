@@ -5,3 +5,7 @@
 
 ## Where the key is
 Your secret lives in a Render environment variable named GEMINI_API_KEY. It never touches this repository, the client code, or the browser -a quick search for "AIza" across the repo confirms nothing is exposed.
+
+## Links
+Live site: https://NancyDeaux.github.io/ask-the-truck/
+proxy-key: https://proxy-key-on5b.onrender.com/
