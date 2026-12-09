@@ -7,7 +7,7 @@ const statusText = document.getElementById("status");
 const answer = document.getElementById("answer");
 
 async function askTruck() {
-    if (questionBox.ariaValueMax.trim() === "") {
+    if (questionBox.value.trim() === "") {
         statusText.textContent = "Please enter a question.";
         return;
     }
